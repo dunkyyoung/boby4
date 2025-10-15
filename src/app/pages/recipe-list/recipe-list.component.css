@@ -1,0 +1,31 @@
+.filters {
+  margin-bottom: 1rem;
+}
+
+.filters button {
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+
+.filters button.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.recipe-list {
+  display: flex;
+  overflow-x: auto;
+}
+
+.recipe-item {
+  min-width: 200px;
+  margin-right: 1rem;
+  background: #f9f9f9;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.recipe-item a {
+  text-decoration: none;
+  color: black;
+}

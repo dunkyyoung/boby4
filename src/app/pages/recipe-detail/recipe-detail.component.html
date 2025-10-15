@@ -1,0 +1,9 @@
+<div *ngIf="loading">Загрузка...</div>
+
+<div *ngIf="!loading && recipe">
+  <h2>{{ recipe.title }}</h2>
+  <p>Категория: {{ recipe.category }}</p>
+  <p>Сложность: {{ recipe.difficulty }}</p>
+  <p>Описание: {{ recipe.description }}</p>
+  <button (click)="router.navigate(['/', recipe.category, 'all'])">Вернуться</button>
+</div>

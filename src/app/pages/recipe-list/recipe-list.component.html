@@ -1,0 +1,30 @@
+<div class="filters">
+  <div>
+    Категории:
+    <button *ngFor="let cat of categories"
+            (click)="onCategoryChange(cat)"
+            [class.active]="cat === category">
+      {{ cat }}
+    </button>
+  </div>
+  <div>
+    Сложность:
+    <button *ngFor="let diff of difficulties"
+            (click)="onDifficultyChange(diff)"
+            [class.active]="diff === difficulty">
+      {{ diff }}
+    </button>
+  </div>
+</div>
+
+<div *ngIf="loading">Загрузка...</div>
+
+<div class="recipe-list" *ngIf="!loading && recipes.length > 0">
+  <div class="recipe-item" *ngFor="let recipe of recipes">
+    <a [routerLink]="['/recipe', recipe.id]">{{ recipe.title }}</a>
+  </div>
+</div>
+
+<div *ngIf="!loading && recipes.length === 0">
+  Рецепты не найдены.
+</div>
